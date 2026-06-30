@@ -4,6 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const type = params.get('type') || 'success';
 
     if (!message) return;
+    
 
     const modal = document.createElement('div');
     modal.className = `alert-popup ${type}`;

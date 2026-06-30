@@ -8,7 +8,7 @@ $dbHost = '127.0.0.1';
 $dbName = 'OzunaFit2';
 $dbUser = 'root';
 $dbPass = '';
-
+ 
 try {
     // 1. Conexión inicial al servidor MySQL
     $pdo = new PDO("mysql:host=$dbHost;charset=utf8mb4", $dbUser, $dbPass, [
@@ -98,6 +98,7 @@ try {
         diet_details TEXT,
         FOREIGN KEY (plan_id) REFERENCES plans(id) ON DELETE CASCADE
     );");
+
 
 } catch (Exception $e) {
     die("Error al construir la estructura automática de tablas: " . $e->getMessage());

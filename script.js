@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!authSection || !loginTab || !registerTab || !loginForm || !registerForm) {
         return;
     }
+    
 
     function switchTab(mode) {
         if (mode === 'register') {

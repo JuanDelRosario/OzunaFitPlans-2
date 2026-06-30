@@ -116,6 +116,7 @@ $p_stmt = $pdo->prepare($p_sql);
 $p_stmt->execute(["%$plan_search%", "%$plan_search%"]);
 $plans = $p_stmt->fetchAll();
 
+
 $all_plans = $pdo->query('SELECT id, title FROM plans')->fetchAll();
 
 // Métricas globales reales del Dashboard

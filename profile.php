@@ -67,6 +67,7 @@ $weeklySchedule = $scheduleStmt->fetchAll();
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    
     <meta charset="UTF-8">
     <title>Mi Perfil Fitness | OzunaFitPalns+</title>
     <link rel="stylesheet" href="style.css">
